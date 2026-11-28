@@ -1,4 +1,4 @@
-# webanto-com
+# Webanto
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,151 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-webanto-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://webanto.com/
+Webanto provides AI-powered product description generation for e‑commerce platforms like Shopify and WooCommerce. Their service lets merchants input product details and receive brand‑voice‑consistent copy, with options to review, edit, and publish directly to their stores. The platform also offers a developer API for automated integration, enabling businesses to scale content creation across large catalogs while maintaining quality and compliance with data‑privacy standards.
+
+**Areas:** AI · E‑commerce · Content Generation · Developer API · SaaS
+
+## Webanto on APIs.io
+
+Everything profiled for Webanto is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/webanto-com/](https://apis.io/providers/webanto-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Webanto Catalog API](https://apis.io/apis/webanto-com/webanto-com-catalog-api/) — The Catalog API from Webanto, for catalog.
+- [Webanto Connected products API](https://apis.io/apis/webanto-com/webanto-com-connected-products-api/) — The Connected products API from Webanto, for connected products.
+- [Webanto Gateway API](https://apis.io/apis/webanto-com/webanto-com-gateway-api/) — The Gateway API from Webanto, for gateway.
+- [Webanto Inference API](https://apis.io/apis/webanto-com/webanto-com-inference-api/) — The Inference API from Webanto, for inference.
+- [Webanto Jobs API](https://apis.io/apis/webanto-com/webanto-com-jobs-api/) — The Jobs API from Webanto, for jobs.
+- [Webanto MCP API](https://apis.io/apis/webanto-com/webanto-com-mcp-api/) — The MCP API from Webanto, for mcp.
+- [Webanto Operations API](https://apis.io/apis/webanto-com/webanto-com-operations-api/) — The Operations API from Webanto, for operations.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Webanto Com Webhooks](https://apis.io/asyncapis/webanto-com/webanto-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Webanto Agentic Access](https://apis.io/agentic-access/webanto-com/webanto-com-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [CatalogItem](https://apis.io/schemas/webanto-com/webanto-com-catalog-item/)
+- [CatalogItemUpsert](https://apis.io/schemas/webanto-com/webanto-com-catalog-item-upsert/)
+- [JobEnvelope](https://apis.io/schemas/webanto-com/webanto-com-job-envelope/)
+- [Paginated](https://apis.io/schemas/webanto-com/webanto-com-paginated/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Webanto Com Context](https://apis.io/jsonld/webanto-com/webanto-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Webanto API Rules](https://apis.io/rules/webanto-com/webanto-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Webanto Authentication](https://apis.io/security/webanto-com/webanto-com-authentication/)
+- [Webanto Domain Security](https://apis.io/security/webanto-com/webanto-com-domain-security/)
+- [Webanto Vulnerability Disclosure](https://apis.io/security/webanto-com/webanto-com-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Webanto Scopes](https://apis.io/scopes/webanto-com/webanto-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Webanto Plans Pricing](https://apis.io/plans/webanto-com/webanto-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://webanto.com/)
+- [Documentation](https://webanto.com/docs)
+- [API reference](https://webanto.com/docs)
+- [Pricing](https://webanto.com/services/pricing)
+- [Sign up](https://webanto.com/account/register?goal=catalog)
+- [Blog](https://webanto.com/blog)
+- [Terms of service](https://webanto.com/terms)
+- [Privacy policy](https://webanto.com/privacy)
+- [GitHub](https://github.com/empline)
+
+## API Evangelist rating
+
+**Kin Score 58.8** — strong · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 66.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 62.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/webanto-com/](https://apis.io/providers/webanto-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Webanto: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/webanto-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
